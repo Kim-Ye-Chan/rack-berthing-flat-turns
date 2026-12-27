@@ -1,0 +1,32 @@
+519fd771 2026-12-27 14:52:45 +0900 paper v10 final; P1c packaged
+7a9736ff 2026-12-27 14:47:32 +0900 E2E-P1c result: not confirmed
+8a56fbce 2026-12-27 13:35:16 +0900 E2E-P1c plan + amendment 1 (runs in progress, no results analysed)
+1edc4c5e 2026-12-27 09:21:11 +0900 E2E-P1b FLAT-P follow-up; paper v7
+b60e0327 2026-12-27 08:06:15 +0900 E2E-P1 phase 1 final; paper v6
+b4c2b458 2026-12-26 22:24:52 +0900 pre-register E2E-P1
+ba7e5ad0 2026-12-26 21:22:19 +0900 delivery v5
+2f06466b 2026-12-26 21:12:25 +0900 editor2: theory3 results integrated, Lean M W F
+f37fbcf1 2026-12-26 16:59:24 +0900 verifier5+lit3 fixes, delivery v4
+e6348cea 2026-12-26 16:47:26 +0900 editor: referee5 fixes, Lean sweep row
+5d26d331 2026-12-26 16:31:05 +0900 pre-register E2E-R real-derived cases
+54f71eee 2026-12-26 16:16:40 +0900 delivery v3
+56edf9d2 2026-12-26 16:06:36 +0900 rerun: cost split, 60s n=160
+46a74184 2026-12-26 15:18:19 +0900 post-hoc fair arms and calibration in paper
+80ce7e37 2026-12-26 15:17:06 +0900 fair REPORT: time label
+3e73b43e 2026-12-26 15:16:59 +0900 E2E-3 (post hoc): Edge-L and Lat-only arms, test3 routings, calibration; agents/fair/REPORT.md
+189f37c1 2026-12-26 14:37:34 +0900 restructure: appendices for bounds, heuristic details, Lean table; new abstract
+db24cc8b 2026-12-26 14:35:23 +0900 referee4 fixes part 1
+d94bdf58 2026-12-26 14:32:58 +0900 E2E-3 plan (post hoc, before any run): Edge-L and Lat-only arms
+a191ba00 2026-12-26 14:20:32 +0900 final fixes, delivery 1
+985fa988 2026-12-26 14:12:16 +0900 E2E-2 results in paper, abstract
+761d044e 2026-12-26 12:27:14 +0900 untrack pycache
+c01b712a 2026-12-26 12:27:04 +0900 lateral REPORT: DBG run count
+e7f27454 2026-12-26 12:26:59 +0900 E2E-2 dev: B2L (B2 + priced lateral distance), independent check, dev instances 101-104, alpha tuning (chosen 0.4)
+6601b61a 2026-12-26 12:16:08 +0900 verifier2 fixes
+078564ab 2026-12-26 12:03:25 +0900 related work rewrite, gadget fig, lean ls-load-sides tie fix
+eaff938b 2026-12-26 11:45:28 +0900 referee3 fixes, ls-load-sides
+5e00dade 2026-12-26 11:20:46 +0900 e2e results, checker fix, paper restructure
+89195c8a 2026-12-26 07:53:54 +0900 paper draft 1 after independent verification
+ee82b733 2026-12-26 04:45:18 +0900 amendment 1: fixed lns2 build
+bdb9688e 2026-12-26 03:45:48 +0900 freeze solvers and test plan
+34d471d6 2026-12-26 00:59:28 +0900 spec v1, checker, generator, dev set
