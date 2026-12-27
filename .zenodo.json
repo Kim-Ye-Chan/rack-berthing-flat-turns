@@ -1,0 +1,28 @@
+{
+  "title": "Rack berthing with flat turns: complexity and heuristics for pipe rack layout (paper, code, data, Lean proofs and test plans)",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Kim, Yechan",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "description": "Manuscript, LaTeX sources, instance generator, independent checker, heuristics, 3D leg router and its checker, raw results, Lean 4 development and the recorded test plans for the paper of the same title. All instances are synthetic; no plant or company data was used. Most of the code was written with an AI assistant (Claude, Anthropic) under the author's direction. Companion study and benchmark: https://doi.org/10.5281/zenodo.25679984",
+  "license": "mit",
+  "keywords": [
+    "pipe rack",
+    "layout",
+    "complexity",
+    "approximation",
+    "heuristics",
+    "Lean 4",
+    "pipe routing"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25679984",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}
